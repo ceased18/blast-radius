@@ -44,7 +44,7 @@ Read the [agent entry guide](public-evidence/llms.txt), [interface/setup guide](
 ## What works
 
 - Python CLI collects allowed public status feeds, records source coverage and failures, and stores incidents in SQLite.
-- Matching separates explicit provider attribution, provider mentions, internal causes, mitigations, and temporal candidates. A correlation is never labeled a confirmed cause.
+- Matching separates explicit provider attribution, provider mentions, internal causes, mitigations, and temporal candidates. A correlation is never labeled a confirmed cause. When a report blames a provider but names only a model, the record says the provider's identity is inferred.
 - The public landing page and evidence explorer expose the selected pack, source links, counterevidence and unknowns. The private dashboard adds the full account queue, drafts, handoffs, replay, run ledger and digest.
 - Every named account is a research candidate. Enterprise fit, current architecture, build-versus-buy, and existing OpenRouter use stay unknown without sources.
 - Collection and source-based drafting work without an API key. Deterministic drafts are labeled. They are not claimed as model-generated results.
